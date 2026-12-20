@@ -31,7 +31,48 @@
     // println!("Before: {}", x);  
     // x = 10;
     // // println!("After: {}", x);
+    // let player_name = "Iza";
+    // let mut health = 100;
+    // let mut stats = 0;
+    // let mut level = 1;
 
+    // health -= 40;
+    // stats += 400;
+    // level += 3;
+
+    // print!("===Pertandingan Selesai====\n");
+    // print!("{} berhasil memenangkan pertandingan.\nDengan hasil {}, dan berhak naik level menjadi level {}\n", player_name, stats, level);
+    // print!("Cek status health bar: {}", health);
+
+    // Belajar rust - variael - output -syntax
+    // ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    // Tipe data di rust
+    // let temperature: i32 = -5;
+    // let age: u32 = 32;
+
+    // print!("Temperature: {}\n", temperature);
+    // print!("Age: {}\n", age);
+    // catatan
+    /* i disini berfungsi untuk menyimpan angka yang berada di rentang kiri (negatif) dan juga rentang kanan (positif)
+    , sedangkan u digunakan untuk menyimpan angka positif yakni dari 0 hingga 255(tergantung jumlah angka dibelakang simbol u)
+    */
+    // let kembalian: f32 = 20000.35999;
+
+    // print!("kembalian belanja doni adalah {}", kembalian);
+    /* floating point, adalah fungsi pembulatan yang dimiliki rust untuk menyimpan angka desimal yang memiliki nilai koreksi
+    contohnya, f64 untuk tingkat ketelitian sebanyak 15 digit dibelakang koma, sedangkan f32 untuk 7 digit */
+
+    // let nilai_ku: char = 'B';
+    // println!("Nilai ku adalah {}", nilai_ku);
+
+    // let name: &str = "Johan";
+    // println!("My name is {} and my grade is {}", name, nilai_ku);
+
+    // let login: bool = true;
+    // print!("Apakah user sudah login? {}", login);
+
+    // Belajar rust - tipe data -> hari ke 3
+    
     // ini hanya bahan belajar, jangan diambil hati.
     // tapi kalau mau didoain kesana ya boleh
 }
