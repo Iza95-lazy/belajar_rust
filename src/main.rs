@@ -75,4 +75,13 @@
     
     // ini hanya bahan belajar, jangan diambil hati.
     // tapi kalau mau didoain kesana ya boleh
+
+    // const LAHIR: i32 = 21;
+    // const NAMABELAKANG: &str = "Ariza";
+
+    // print!("Hi mr. {} who's born on {} February", NAMABELAKANG, LAHIR * 2);
+    //untuk const nama variabel ditulis dengan UPPERCASE dan juga harus memiliki tipe data
+
+    // checkpoint const
+    
 }
