@@ -115,4 +115,35 @@
     /* jadi dalam rust itu ada type casting, dari angka ke huruf maupun sebaliknya atau diantara dua tipe bilangan
     untuk fungsi yang digunakan dari number ke string itu pake .to_string() sedangkan dari string ke number itu pake fungsi .parse().unwrap()*/
     
+    // checkpoint type casting
+    // operator
+    /*
+    Math operator = +, -, *, /, %
+    Comparison operator = >, <, >=, !=, ==
+    Logical = &&, ||, ! (and, or, not)
+    */
+    // let mut x = 10;
+    // println!("Start: {}", x);
+
+    //  x += 5;
+    // println!("After += 5: {}", x);
+
+    //  x -= 2;
+    // println!("After -= 2: {}", x);
+
+    //  x *= 2;
+    //  println!("After *= 2: {}", x);
+
+    //  x /= 3;
+    // println!("After /= 3: {}", x as f64);
+
+    // x %= 4;
+    // println!("After %= 4: {}", x);
+
+//     let logged_in = true;
+//   let is_admin = false;
+
+//   println!("Is regular user: {}", logged_in && !is_admin);
+//   println!("Has any access: {}", logged_in || is_admin);
+//   println!("Not logged in: {}", !logged_in);
 }
