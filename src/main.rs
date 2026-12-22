@@ -83,5 +83,36 @@
     //untuk const nama variabel ditulis dengan UPPERCASE dan juga harus memiliki tipe data
 
     // checkpoint const
+
+    // let harga: i32 = 3000;
+    // let barang: i32 = 421;
+
+    // println!("Barang yang kamu beli sejumlah {} dengan harga jual perproduk adalah {}", harga, barang);
+    // let harga_total = harga as f64 / barang as f64;
+    // println!("Biaya yang perlu dikeluarkan adalah sebesar Rp{}", harga_total);
+
+    // type casting dalam rust tidak diputuskan secara otomatis oleh rust, melainkan secara manual
+    // ada decimal ke bilangan bulat (integers)
+    // let decimal: f64 = 223.44599111;
+    // let integers = decimal as i64;
+    // print!("{}", integers);
+
+    // diantara dua tipe integer
+    // let sigma: u16 = 300;
+    // let alpha = sigma as i32;
+
+    // let gamma: i32 = 300;
+    // let zeta = gamma as u8;
+    // print!("{}", zeta);
+
+    // dari kalimat menjadi integer
+    // let text = "19";
+    // let umur: i32 = text.parse().unwrap();
+
+    // let number: i32 = 27;
+    // let umur = number.to_string();
+    // print!("{}", umur);
+    /* jadi dalam rust itu ada type casting, dari angka ke huruf maupun sebaliknya atau diantara dua tipe bilangan
+    untuk fungsi yang digunakan dari number ke string itu pake .to_string() sedangkan dari string ke number itu pake fungsi .parse().unwrap()*/
     
 }
